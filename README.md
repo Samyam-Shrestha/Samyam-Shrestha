@@ -12,4 +12,7 @@ Hey! My name is Samyam Shrestha currently final year student in RV university Ba
 ![](https://streak-stats.demolab.com/?user=Samyam-Shrestha&theme=monokai&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Samyam-Shrestha&theme=monokai&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
